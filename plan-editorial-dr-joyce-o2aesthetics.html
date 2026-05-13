@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan Editorial 30 días — Dra. Joyce Matheson · O2 Aesthetics</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0D1B3E;
+  --navy-light: #E8EAF0;
+  --teal: #0F6E56;
+  --teal-light: #E1F5EE;
+  --teal-mid: #EBF9F4;
+  --blue: #185FA5;
+  --blue-light: #E6F1FB;
+  --blue-mid: #EFF6FE;
+  --purple: #3C3489;
+  --purple-light: #EEEDFE;
+  --purple-mid: #F3F2FE;
+  --amber: #854F0B;
+  --amber-light: #FAEEDA;
+  --amber-mid: #FDF3E3;
+  --coral: #993C1D;
+  --coral-light: #FAECE7;
+  --coral-mid: #FDF0EC;
+  --pink: #72243E;
+  --pink-light: #FBEAF0;
+  --pink-mid: #FDF0F5;
+  --gray-bg: #F8F7F4;
+  --gray-border: #E5E3DE;
+  --gray-text: #6B6960;
+  --text: #1A1A18;
+  --white: #FFFFFF;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--gray-bg);
+  min-height: 100vh;
+}
+
+/* HEADER */
+.site-header {
+  background: var(--navy);
+  padding: 2.5rem 1.5rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.site-header::before {
+  content: 'O₂';
+  position: absolute;
+  right: -10px;
+  top: -20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 140px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.04);
+  pointer-events: none;
+}
+.header-tag {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+  border: 0.5px solid rgba(255,255,255,0.2);
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 0.875rem;
+}
+.site-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(22px, 5vw, 32px);
+  font-weight: 500;
+  color: white;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+.site-header .sub {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 1.25rem;
+}
+.hilo-box {
+  background: rgba(255,255,255,0.06);
+  border: 0.5px solid rgba(255,255,255,0.15);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+}
+.hilo-box .hl { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 4px; }
+.hilo-box p { font-size: 12px; color: rgba(255,255,255,0.75); font-style: italic; line-height: 1.6; }
+
+/* BIO */
+.bio-section {
+  background: var(--navy-light);
+  border-left: 3px solid var(--navy);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 0.875rem 1rem;
+  margin: 1.25rem 1rem 0;
+}
+.bio-section .bl { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy); margin-bottom: 6px; font-weight: 500; }
+.bio-section p { font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 500; color: var(--navy); line-height: 1.85; }
+
+/* TABS NAV */
+.tabs-wrap { padding: 1.25rem 1rem 0; position: sticky; top: 0; background: var(--gray-bg); z-index: 50; border-bottom: 0.5px solid var(--gray-border); }
+.tabs { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 0; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab-btn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 0.5px solid var(--gray-border);
+  border-bottom: none;
+  background: var(--white);
+  color: var(--gray-text);
+  white-space: nowrap;
+  transition: all 0.15s;
+  font-family: 'DM Sans', sans-serif;
+}
+.tab-btn.active { background: var(--navy); color: white; border-color: var(--navy); }
+.tab-btn:hover:not(.active) { background: var(--gray-bg); color: var(--text); }
+
+/* PANELS */
+.panels { padding: 1.25rem 1rem 2rem; }
+.panel { display: none; animation: fadeIn 0.2s ease; }
+.panel.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+/* FOCUS BOX */
+.focus-box {
+  background: var(--amber-mid);
+  border: 1.5px solid #BA7517;
+  border-radius: var(--radius);
+  padding: 0.875rem 1.1rem;
+  margin-bottom: 1.25rem;
+}
+.focus-box h4 { font-size: 13px; font-weight: 500; color: var(--amber); margin-bottom: 4px; }
+.focus-box p { font-size: 12px; color: #633806; line-height: 1.6; }
+
+/* PILARES */
+.pilares-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 1.25rem; }
+@media(max-width: 600px) { .pilares-grid { grid-template-columns: 1fr; } }
+.pilar-card { border-radius: var(--radius); padding: 1rem; position: relative; }
+.pilar-card .pc-tag { font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 500; margin-bottom: 4px; display: block; }
+.pilar-card .pc-pct { font-size: 22px; font-weight: 500; display: block; margin-bottom: 2px; }
+.pilar-card h4 { font-size: 13px; font-weight: 500; margin-bottom: 4px; }
+.pilar-card p { font-size: 11px; line-height: 1.55; opacity: 0.85; }
+.pilar-card .mes-badge { position: absolute; top: 8px; right: 8px; font-size: 9px; padding: 2px 6px; border-radius: 8px; font-weight: 500; }
+
+/* SEMANA CARD */
+.semana-card {
+  background: var(--white);
+  border: 0.5px solid var(--gray-border);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+.semana-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.07); }
+.semana-card.destacada { border: 2px solid var(--teal); }
+.semana-header {
+  padding: 0.875rem 1.1rem;
+  border-bottom: 0.5px solid var(--gray-border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.semana-card.destacada .semana-header { background: var(--teal-mid); }
+.s-num {
+  width: 32px; height: 32px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 500; flex-shrink: 0;
+}
+.semana-header h3 { font-size: 14px; font-weight: 500; flex: 1; line-height: 1.3; }
+.s-tag { font-size: 10px; padding: 2px 8px; border-radius: 10px; font-weight: 500; white-space: nowrap; }
+.rec-pill { background: var(--teal); color: white; font-size: 10px; padding: 2px 7px; border-radius: 8px; font-weight: 500; margin-left: 4px; white-space: nowrap; }
+
+/* CONTENT BLOCK */
+.cb { padding: 1rem 1.1rem; border-bottom: 0.5px solid var(--gray-border); }
+.cb:last-child { border-bottom: none; }
+.cb-top { display: flex; align-items: center; gap: 6px; margin-bottom: 0.6rem; flex-wrap: wrap; }
+.cb-type { font-size: 10px; padding: 2px 8px; border-radius: 10px; font-weight: 500; }
+.cb-title { font-size: 13px; font-weight: 500; line-height: 1.35; }
+.cb-pilar { font-size: 10px; padding: 2px 8px; border-radius: 10px; margin-left: auto; }
+
+/* HOOK BOX */
+.hook-box { border-radius: var(--radius-sm); padding: 0.7rem 0.9rem; margin-bottom: 0.6rem; }
+.hook-box .hk-label { font-size: 10px; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 4px; display: block; }
+.hook-box .hk-text { font-family: 'Playfair Display', serif; font-size: 14px; font-weight: 500; line-height: 1.5; }
+.hook-box .hk-why { font-size: 11px; margin-top: 6px; line-height: 1.5; display: block; opacity: 0.8; }
+
+.desc-text { font-size: 12px; color: var(--gray-text); line-height: 1.65; margin-bottom: 0.5rem; }
+
+/* TAGS */
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 0.4rem; }
+.tag { font-size: 10px; padding: 2px 8px; border-radius: 10px; }
+
+/* SLIDES */
+.slide-list { margin-top: 0.6rem; }
+.slide-row { display: grid; grid-template-columns: 26px 1fr; gap: 8px; padding: 0.45rem 0; border-bottom: 0.5px solid var(--gray-border); }
+.slide-row:last-child { border-bottom: none; }
+.slide-n { width: 22px; height: 22px; border-radius: 50%; font-size: 10px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.slide-row p { font-size: 12px; color: var(--gray-text); line-height: 1.5; }
+.slide-row strong { color: var(--text); font-weight: 500; }
+
+/* WARN */
+.warn-box { display: flex; gap: 8px; padding: 0.65rem 0.9rem; border-radius: var(--radius-sm); margin-top: 0.6rem; align-items: flex-start; }
+.warn-box .wi { font-size: 15px; flex-shrink: 0; margin-top: 1px; }
+.warn-box p { font-size: 12px; line-height: 1.5; }
+
+/* DESTACADAS */
+.dest-intro { font-size: 12px; color: var(--gray-text); line-height: 1.6; padding: 0 0 1rem; }
+.dest-card { background: var(--white); border: 0.5px solid var(--gray-border); border-radius: var(--radius); margin-bottom: 0.75rem; overflow: hidden; }
+.dest-header { padding: 0.75rem 1.1rem; border-bottom: 0.5px solid var(--gray-border); display: flex; gap: 10px; align-items: center; }
+.dest-icon { font-size: 18px; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 50%; flex-shrink: 0; }
+.dest-header h4 { font-size: 13px; font-weight: 500; }
+.dest-header span { font-size: 11px; color: var(--gray-text); }
+.dest-body { padding: 0.875rem 1.1rem; }
+.dest-body p { font-size: 12px; color: var(--gray-text); line-height: 1.6; }
+
+/* PÚBLICO */
+.pub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.75rem; }
+@media(max-width:500px) { .pub-grid { grid-template-columns: 1fr; } }
+.pub-card { background: var(--white); border: 0.5px solid var(--gray-border); border-radius: var(--radius); padding: 0.875rem 1rem; }
+.pub-card h4 { font-size: 12px; font-weight: 500; margin-bottom: 8px; }
+.pub-card ul { padding-left: 1rem; }
+.pub-card li { font-size: 12px; color: var(--gray-text); line-height: 1.6; margin-bottom: 3px; }
+.pub-card li strong { color: var(--text); font-weight: 500; }
+.pub-full { background: var(--white); border: 0.5px solid var(--gray-border); border-radius: var(--radius); padding: 0.875rem 1rem; margin-top: 0.75rem; }
+.pub-full h4 { font-size: 12px; font-weight: 500; margin-bottom: 6px; }
+.pub-full p { font-size: 12px; color: var(--gray-text); line-height: 1.65; }
+
+/* FUTURO */
+.fut-card { background: var(--white); border: 0.5px solid var(--gray-border); border-radius: var(--radius); overflow: hidden; margin-bottom: 0.75rem; }
+.fut-header { padding: 0.75rem 1.1rem; border-bottom: 0.5px solid var(--gray-border); display: flex; gap: 10px; align-items: center; }
+.fut-num { width: 32px; height: 32px; border-radius: 50%; font-size: 13px; font-weight: 500; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.fut-header h3 { font-size: 14px; font-weight: 500; }
+.fut-body { padding: 0.875rem 1.1rem; }
+.fut-body p { font-size: 12px; color: var(--gray-text); line-height: 1.65; }
+.opp-box { background: var(--gray-bg); border: 1px dashed var(--gray-border); border-radius: var(--radius); padding: 1rem 1.1rem; margin-top: 0.75rem; }
+.opp-box h4 { font-size: 13px; font-weight: 500; margin-bottom: 6px; }
+.opp-box p { font-size: 12px; color: var(--gray-text); line-height: 1.65; }
+
+/* color helpers */
+.bg-teal { background: var(--teal-light); color: var(--teal); }
+.bg-blue { background: var(--blue-light); color: var(--blue); }
+.bg-purple { background: var(--purple-light); color: var(--purple); }
+.bg-amber { background: var(--amber-light); color: var(--amber); }
+.bg-coral { background: var(--coral-light); color: var(--coral); }
+.bg-pink { background: var(--pink-light); color: var(--pink); }
+.bg-navy { background: var(--navy-light); color: var(--navy); }
+.bg-gray { background: var(--gray-bg); color: var(--gray-text); }
+
+.hk-teal { background: var(--teal-mid); } .hk-teal .hk-label { color: var(--teal); } .hk-teal .hk-text { color: var(--teal); } .hk-teal .hk-why { color: #0F6E56; }
+.hk-blue { background: var(--blue-mid); } .hk-blue .hk-label { color: var(--blue); } .hk-blue .hk-text { color: var(--blue); } .hk-blue .hk-why { color: #185FA5; }
+.hk-coral { background: var(--coral-mid); } .hk-coral .hk-label { color: var(--coral); } .hk-coral .hk-text { color: var(--coral); } .hk-coral .hk-why { color: var(--coral); }
+.hk-amber { background: var(--amber-mid); } .hk-amber .hk-label { color: var(--amber); } .hk-amber .hk-text { color: var(--amber); } .hk-amber .hk-why { color: var(--amber); }
+.hk-pink { background: var(--pink-mid); } .hk-pink .hk-label { color: var(--pink); } .hk-pink .hk-text { color: var(--pink); } .hk-pink .hk-why { color: var(--pink); }
+.hk-navy { background: var(--navy-light); } .hk-navy .hk-label { color: var(--navy); } .hk-navy .hk-text { color: var(--navy); } .hk-navy .hk-why { color: #2A3A6B; }
+
+.warn-amber { background: var(--amber-mid); } .warn-amber .wi { color: var(--amber); } .warn-amber p { color: #633806; }
+.warn-teal { background: var(--teal-mid); } .warn-teal .wi { color: var(--teal); } .warn-teal p { color: var(--teal); }
+.warn-blue { background: var(--blue-mid); } .warn-blue .wi { color: var(--blue); } .warn-blue p { color: var(--blue); }
+.warn-coral { background: var(--coral-mid); } .warn-coral .wi { color: var(--coral); } .warn-coral p { color: var(--coral); }
+
+/* FOOTER */
+footer { text-align: center; padding: 1.5rem 1rem 2rem; font-size: 11px; color: var(--gray-text); border-top: 0.5px solid var(--gray-border); }
+footer strong { color: var(--text); font-weight: 500; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="site-header">
+  <div class="header-tag">Plan Editorial Confidencial · Mayo–Junio 2026</div>
+  <h1>Plan Editorial 30 días<br>Dra. Joyce Matheson</h1>
+  <div class="sub">O2 Aesthetics · Temuco · Estrategia: Nataly Gómez · 1 Reel + 1 Carrusel por semana</div>
+  <div class="hilo-box">
+    <div class="hl">Hilo conductor</div>
+    <p>"Comparto medicina estética y armonización facial desde el rigor académico y la ética clínica, para pacientes que quieren resultados naturales que respeten su anatomía."</p>
+  </div>
+</div>
+
+<!-- BIO -->
+<div class="bio-section">
+  <div class="bl">Frase de posicionamiento — Bio de Instagram</div>
+  <p>Estética Facial Temuco 🔬<br>
+  Directora Postgrado Estética Facial UFRO · 4ª versión<br>
+  Devolviéndole el criterio médico a la estética.<br>
+  📍 O2 Aesthetics · Temuco · 👇 Agenda tu evaluación</p>
+</div>
+
+<!-- TABS -->
+<div class="tabs-wrap">
+  <div class="tabs" role="tablist" aria-label="Secciones del plan editorial">
+    <button class="tab-btn active" type="button" role="tab" data-tab="base" aria-controls="base" aria-selected="true" onclick="show('base',this)">Base estratégica</button>
+    <button class="tab-btn" type="button" role="tab" data-tab="semanas" aria-controls="semanas" aria-selected="false" onclick="show('semanas',this)">Plan semana a semana</button>
+    <button class="tab-btn" type="button" role="tab" data-tab="destacadas" aria-controls="destacadas" aria-selected="false" onclick="show('destacadas',this)">Historias destacadas</button>
+    <button class="tab-btn" type="button" role="tab" data-tab="publico" aria-controls="publico" aria-selected="false" onclick="show('publico',this)">Público objetivo</button>
+    <button class="tab-btn" type="button" role="tab" data-tab="futuro" aria-controls="futuro" aria-selected="false" onclick="show('futuro',this)">Próximos meses</button>
+  </div>
+</div>
+
+<div class="panels">
+
+<!-- BASE -->
+<div class="panel active" id="base" role="tabpanel" aria-labelledby="tab-base" aria-hidden="false">
+  <div class="focus-box">
+    <h4>⚠️ Enfoque mes 1: Pilar 1 — Autoridad Médica</h4>
+    <p>Los Pilares 2 y 3 están definidos y se activan desde el mes 2. Este mes el foco es establecer autoridad médica como base. Sin esa base, la conexión humana y la conversión no tienen respaldo. Primero que te conozcan como referente, luego que te quieran como persona.</p>
+  </div>
+  <div class="pilares-grid">
+    <div class="pilar-card" style="background:var(--blue-light);border:2px solid var(--blue);">
+      <span class="mes-badge" style="background:var(--blue);color:white;">MES 1</span>
+      <span class="pc-tag" style="color:var(--blue);">Pilar 1 · 40%</span>
+      <span class="pc-pct" style="color:var(--blue);">Autoridad Médica</span>
+      <h4 style="color:var(--blue);">Contenido educativo con evidencia</h4>
+      <p style="color:#185FA5;">Videos educativos, casos clínicos, postgrado UFRO. La referente científica del sur de Chile.</p>
+    </div>
+    <div class="pilar-card" style="background:var(--purple-light);">
+      <span class="pc-tag" style="color:var(--purple);">Pilar 2 · 35%</span>
+      <span class="pc-pct" style="color:var(--purple);">Conexión Humana</span>
+      <h4 style="color:var(--purple);">Multipotencialidad y valores</h4>
+      <p style="color:#534AB7;">MBA, Disney, tango. Prueba de que va a fondo en todo lo que ama. Se activa desde mes 2.</p>
+    </div>
+    <div class="pilar-card" style="background:var(--teal-light);">
+      <span class="pc-tag" style="color:var(--teal);">Pilar 3 · 25%</span>
+      <span class="pc-pct" style="color:var(--teal);">Conversión Ética</span>
+      <h4 style="color:var(--teal);">Vender sin parecer comercial</h4>
+      <p style="color:#0F6E56;">Proceso de evaluación, equipo O2, derivaciones. Se activa gradualmente.</p>
+    </div>
+  </div>
+</div>
+
+<!-- SEMANAS -->
+<div class="panel" id="semanas" role="tabpanel" aria-labelledby="tab-semanas" aria-hidden="true">
+
+  <!-- S1 -->
+  <div class="semana-card destacada">
+    <div class="semana-header">
+      <div class="s-num bg-teal">S1</div>
+      <h3>Semana 1 — Contenido de valor desde el primer día <span class="rec-pill">Primera publicación</span></h3>
+      <div class="s-tag bg-teal">Autoridad + Sobre mí</div>
+    </div>
+    <div class="cb">
+      <div class="cb-top">
+        <div class="cb-type bg-teal">🎬 REEL · Educativo</div>
+        <div class="cb-title">Si tuviera presupuesto bajo, estos son los 3 tratamientos con los que iniciaría</div>
+        <div class="cb-pilar bg-teal">Autoridad</div>
+      </div>
+      <div class="hook-box hk-teal">
+        <span class="hk-label">Hook — entra directo, sin presentación</span>
+        <div class="hk-text">"Si yo tuviera un presupuesto bajo para verme más joven, estos son los 3 tratamientos con los que iniciaría — en este orden exacto."</div>
+        <span class="hk-why">Promete una lista ordenada por criterio médico. "En este orden exacto" retiene porque el usuario quiere saber el orden. Le da una razón concreta para quedarse hasta el final. Altísimo potencial de guardar y compartir entre el segmento 25–50.</span>
+      </div>
+      <p class="desc-text">Ella a cámara, directo al punto. Explica los 3 tratamientos de entrada con mejor relación costo-beneficio según su criterio médico. No menciona precios. No vende. Solo da criterio médico útil que ninguna influencer puede dar. CTA: "¿Cuál de estos tres te genera más dudas? Escríbeme en comentarios."</p>
+      <div class="tags">
+        <span class="tag bg-teal">Contenido de valor puro</span>
+        <span class="tag bg-blue">Alto ratio de guardados</span>
+        <span class="tag bg-amber">Atrae segmento 25–50</span>
+      </div>
+      <div class="warn-box warn-amber">
+        <span class="wi">⚠️</span>
+        <p><strong>Regla de oro:</strong> No abre con "hola soy la Dra. Joyce". Entra directo con el hook. La gente sigue a quien les da valor desde el segundo 1.</p>
+      </div>
+    </div>
+    <div class="cb">
+      <div class="cb-top">
+        <div class="cb-type bg-blue">📊 CARRUSEL · Sobre mí</div>
+        <div class="cb-title">Quién soy — trayectoria, estudios y filosofía de trabajo</div>
+        <div class="cb-pilar bg-blue">Autoridad + Conexión</div>
+      </div>
+      <div class="hook-box hk-blue">
+        <span class="hk-label">Hook — slide 1 (foto de ella + texto encima)</span>
+        <div class="hk-text">"Antes de que me preguntes qué tratamiento necesitas, quiero que sepas quién va a responderte."</div>
+        <span class="hk-why">No es presentación de ego — es una promesa de criterio médico. Posiciona la presentación como información necesaria para tomar una decisión informada.</span>
+      </div>
+      <p class="desc-text">Estructura lámina a lámina — cada slide una sola idea, texto mínimo:</p>
+      <div class="slide-list">
+        <div class="slide-row"><div class="slide-n bg-blue">1</div><p><strong>Hook visual:</strong> Foto profesional de ella, fondo neutro. Texto: "Antes de que me preguntes qué tratamiento necesitas, quiero que sepas quién va a responderte."</p></div>
+        <div class="slide-row"><div class="slide-n bg-blue">2</div><p><strong>Sus estudios:</strong> Odontología UFRO invicta · Ayudante de Anatomía 3 años · Diplomado Estética Facial U. de Chile · Magíster en Negocios. Imagen de diploma o título. Lista visual limpia, sin párrafos.</p></div>
+        <div class="slide-row"><div class="slide-n bg-blue">3</div><p><strong>El postgrado UFRO:</strong> "Creé el postgrado de Estética Facial de la UFRO desde cero. 500 horas · 13 docentes · 4ª versión." Foto de una clase o del programa. Su credencial de autoridad más poderosa.</p></div>
+        <div class="slide-row"><div class="slide-n bg-blue">4</div><p><strong>El MBA aplicado a la clínica:</strong> "Estudié un Magíster en Negocios para construir una clínica ética que también fuera sostenible. Fui la mejor alumna — la única médica entre ingenieros." Conecta su formación con por qué existe O2 Aesthetics.</p></div>
+        <div class="slide-row"><div class="slide-n bg-blue">5</div><p><strong>Su filosofía:</strong> "No trato caras. Acompaño personas que quieren resultados naturales con criterio médico." Fondo limpio, letra grande. La lámina que más se comparte.</p></div>
+        <div class="slide-row"><div class="slide-n bg-blue">6</div><p><strong>CTA:</strong> "Si buscas medicina estética con evidencia y sin resultados exagerados, estás en el lugar correcto. Evaluación en Temuco 📍" + flecha al link en bio.</p></div>
+      </div>
+      <div class="tags" style="margin-top:0.75rem;">
+        <span class="tag bg-blue">Se guarda como referencia</span>
+        <span class="tag bg-purple">Genera confianza antes de la primera consulta</span>
+        <span class="tag bg-teal">Justifica por qué seguirla</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- S2 -->
+  <div class="semana-card">
+    <div class="semana-header">
+      <div class="s-num bg-teal">S2</div>
+      <h3>Semana 2 — Educativo: evaluación y criterio médico</h3>
+      <div class="s-tag bg-teal">Autoridad médica</div>
+    </div>
+    <div class="cb">
+      <div class="cb-top">
+        <div class="cb-type bg-teal">🎬 REEL · Educativo</div>
+        <div class="cb-title">Lo que evalúo antes de poner una sola inyección en tu cara</div>
+        <div class="cb-pilar bg-teal">Autoridad médica</div>
+      </div>
+      <div class="hook-box hk-teal">
+        <span class="hk-label">Hook — primeros 3 segundos</span>
+        <div class="hk-text">"Antes de poner una sola inyección en tu cara, hago esto. La mayoría de los centros en Temuco no."</div>
+        <span class="hk-why">Contraste implícito con la competencia sin nombrarla. "La mayoría no" activa la desconfianza latente del público hacia centros sin criterio médico y retiene porque promete revelar algo que el mercado oculta.</span>
+      </div>
+      <p class="desc-text">Explica su proceso de evaluación médica: anatomía facial, historial clínico, contraindicaciones, plan personalizado. El mensaje no es "somos mejores" — es "esto es lo que debería ser un estándar y no lo es". CTA: "¿Alguna vez te hicieron un tratamiento sin evaluarte primero? Cuéntame."</p>
+      <div class="tags">
+        <span class="tag bg-teal">Genera comentarios de identificación</span>
+        <span class="tag bg-coral">Diferencia sin atacar a la competencia</span>
+        <span class="tag bg-blue">Justifica precio de evaluación</span>
+      </div>
+    </div>
+    <div class="cb">
+      <div class="cb-top">
+        <div class="cb-type bg-blue">📊 CARRUSEL · Educativo</div>
+        <div class="cb-title">"Lo que evalúo antes de tocar tu cara — y que la mayoría no hace"</div>
+        <div class="cb-pilar bg-teal">Autoridad médica</div>
+      </div>
+      <div class="hook-box hk-blue">
+        <span class="hk-label">Hook — slide 1</span>
+        <div class="hk-text">"Antes de poner una sola inyección, hago esto. La mayoría de los centros no."</div>
+      </div>
+      <p class="desc-text">5–7 slides con su proceso: anatomía facial, historial, contraindicaciones, plan personalizado. Slide final: "Por eso en O2 la evaluación tiene un valor. Porque no es un trámite — es medicina."</p>
+      <div class="tags">
+        <span class="tag bg-teal">Alto ratio de guardados</span>
+        <span class="tag bg-amber">Justifica los $20.000 de evaluación</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- S3 -->
+  <div class="semana-card">
+    <div class="semana-header">
+      <div class="s-num bg-coral">S3</div>
+      <h3>Semana 3 — Educativo: malas prácticas y protección del paciente</h3>
+      <div class="s-tag bg-coral">Autoridad + Cruzada</div>
+    </div>
+    <div class="cb">
+      <div class="cb-top">
+        <div class="cb-type bg-coral">🎬 REEL · Educativo-cruzada</div>
+        <div class="cb-title">Por qué Zac Efron quedó irreconocible — malas prácticas de la medicina estética</div>
+        <div class="cb-pilar bg-teal">Autoridad médica</div>
+      </div>
+      <div class="hook-box hk-coral">
+        <span class="hk-label">Hook — primeros 3 segundos</span>
+        <div class="hk-text">"Por qué Zac Efron quedó irreconocible: te explico las malas prácticas de la medicina estética que nadie en el rubro quiere admitir."</div>
+        <span class="hk-why">Un caso conocido públicamente activa curiosidad masiva porque el espectador ya tiene la imagen en mente. "Que nadie quiere admitir" añade tensión y posiciona a la Dra. como quien se atreve a decir lo que otros callan. Alto potencial viral y de shares entre colegas médicos y público general.</span>
+      </div>
+      <p class="desc-text">Explica desde la anatomía facial y la ciencia qué ocurrió visualmente, por qué suceden estos resultados y qué los causa: exceso de producto, falta de evaluación previa, priorizar la venta sobre el criterio médico. Sin nombrar clínicas locales. Mensaje central: "esto no es mala suerte — es ausencia de criterio médico." Este contenido demuestra que ella protege la armonía natural de sus pacientes frente al comercio masivo.</p>
+      <div class="tags">
+        <span class="tag bg-coral">Viral potencial alto</span>
+        <span class="tag bg-teal">Comparten colegas médicos</span>
+        <span class="tag bg-blue">Destruye miedo a resultados exagerados</span>
+        <span class="tag bg-purple">Posiciona O2 como alternativa ética</span>
+      </div>
+    </div>
+    <div class="cb">
+      <div class="cb-top">
+        <div class="cb-type bg-blue">📊 CARRUSEL · Educativo</div>
+        <div class="cb-title">"5 señales de que el lugar donde vas a hacerte estética no es seguro"</div>
+        <div class="cb-pilar bg-teal">Autoridad médica</div>
+      </div>
+      <div class="hook-box hk-coral">
+        <span class="hk-label">Hook — slide 1</span>
+        <div class="hk-text">"Antes de que alguien te toque la cara, necesitas leer esto."</div>
+        <span class="hk-why">Imperativo directo que activa el instinto de protección. Nadie puede ignorar una advertencia sobre su propia seguridad.</span>
+      </div>
+      <p class="desc-text">Señales concretas: no te evalúan antes, no preguntan tu historial, no tienen formación médica, ofrecen descuentos permanentes, no tienen espacio clínico adecuado. Slide final con CTA a evaluación en O2 Aesthetics.</p>
+      <div class="tags">
+        <span class="tag bg-coral">Altísimo ratio de guardados</span>
+        <span class="tag bg-blue">Se comparte entre amigas</span>
+        <span class="tag bg-teal">Filtra pacientes ideales</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- S4 -->
+  <div class="semana-card">
+    <div class="semana-header">
+      <div class="s-num bg-pink">S4</div>
+      <h3>Semana 4 — Emocional: autoestima y el lado humano</h3>
+      <div class="s-tag bg-pink">Conexión humana</div>
+    </div>
+    <div class="cb">
+      <div class="cb-top">
+        <div class="cb-type bg-pink">🎬 REEL · Emocional</div>
+        <div class="cb-title">La estética no es vanidad — es autoestima</div>
+        <div class="cb-pilar bg-pink">Conexión humana</div>
+      </div>
+      <div class="hook-box hk-pink">
+        <span class="hk-label">Hook — primeros 3 segundos</span>
+        <div class="hk-text">"Tuve una paciente en depresión. No le recété nada. Le cambié el reflejo del espejo. Meses después me escribió para contarme que consiguió trabajo."</div>
+        <span class="hk-why">Historia real con arco completo en 3 segundos: problema → acción inesperada → resultado sorpresivo. "Le cambié el reflejo del espejo" es metáfora memorable. El giro de "consiguió trabajo" retiene. Mayor potencial de comentarios del mes.</span>
+      </div>
+      <p class="desc-text">Historia en primera persona, sin revelar identidad de la paciente. Impacto emocional real: autoestima, confianza, efecto en la vida laboral y personal. Cierra: "No vengas a verme solo cuando quieras cambiar algo. Ven cuando quieras recuperarte a ti misma." CTA: "¿Algo en tu cara te ha afectado la confianza? No tienes que contarlo — solo quiero que sepas que no estás sola."</p>
+      <div class="tags">
+        <span class="tag bg-pink">Máximo potencial de comentarios del mes</span>
+        <span class="tag bg-purple">Se comparte por DM entre amigas</span>
+        <span class="tag bg-teal">Genera comunidad real y leal</span>
+      </div>
+    </div>
+    <div class="cb">
+      <div class="cb-top">
+        <div class="cb-type bg-amber">📊 CARRUSEL · Conversión ética</div>
+        <div class="cb-title">"Por qué en O2 Aesthetics cobramos por evaluarte — y por qué eso te protege"</div>
+        <div class="cb-pilar bg-purple">Conversión ética</div>
+      </div>
+      <div class="hook-box hk-amber">
+        <span class="hk-label">Hook — slide 1</span>
+        <div class="hk-text">"Si un lugar te hace un tratamiento en la cara sin evaluarte primero: corre."</div>
+        <span class="hk-why">Imperativo directo que genera incomodidad en quien ya fue a un centro sin evaluación. Esa incomodidad genera guardados, comentarios y DMs.</span>
+      </div>
+      <p class="desc-text">Explica qué incluye la evaluación de $20.000, qué detecta, por qué es medicina y no un trámite. Slide final con CTA directo. Elimina la objeción del precio con argumentos médicos, no comerciales.</p>
+      <div class="tags">
+        <span class="tag bg-amber">Convierte seguidores en pacientes</span>
+        <span class="tag bg-teal">Justifica el precio con criterio</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- DESTACADAS -->
+<div class="panel" id="destacadas" role="tabpanel" aria-labelledby="tab-destacadas" aria-hidden="true">
+  <p class="dest-intro">Tu perfil es tu sala de espera. Alguien nuevo que llega va directo a las destacadas antes de decidir si te sigue. Deben responder en segundos: quién eres, qué haces, por qué confiar en ti.</p>
+  <div class="dest-card">
+    <div class="dest-header">
+      <div class="dest-icon bg-teal">🔬</div>
+      <div><h4>Ciencia</h4><span>Explicación de procedimientos con evidencia médica</span></div>
+    </div>
+    <div class="dest-body"><p>Stories donde explica desde la ciencia: qué hace el ácido hialurónico en el tejido, por qué el botox preventivo tiene sentido, cómo funciona el HIFU a nivel celular. Tono médico pero accesible. Ningún centro sin médico puede replicar esta carpeta.</p></div>
+  </div>
+  <div class="dest-card">
+    <div class="dest-header">
+      <div class="dest-icon bg-coral">✨</div>
+      <div><h4>Resultados</h4><span>Casos clínicos reales con consentimiento</span></div>
+    </div>
+    <div class="dest-body"><p>Antes/después con consentimiento + contexto médico de por qué se eligió ese tratamiento. Sin contexto médico no se sube. Con contexto médico se convierte en el contenido más compartido.</p></div>
+  </div>
+  <div class="dest-card">
+    <div class="dest-header">
+      <div class="dest-icon bg-purple">👩‍⚕️</div>
+      <div><h4>El Equipo</h4><span>Derivación a colegas — Método O2</span></div>
+    </div>
+    <div class="dest-body"><p>Presentación de cada colega: quién es, qué hace, por qué está en O2. Activa consultas para kinesióloga, cosmetóloga, ortodoncista. El "Método O2" es el nombre estratégico para el modelo de derivación interna coordinada.</p></div>
+  </div>
+  <div class="dest-card">
+    <div class="dest-header">
+      <div class="dest-icon bg-amber">🎓</div>
+      <div><h4>Postgrado</h4><span>Autoridad docente UFRO · 4ª versión</span></div>
+    </div>
+    <div class="dest-body"><p>Detrás de escena de una clase, testimonios de médicos que formó, reflexiones sobre medicina estética con evidencia. La carpeta que ningún competidor en Temuco ni en el sur puede tener.</p></div>
+  </div>
+  <div class="warn-box warn-teal" style="margin-top:0.5rem;">
+    <span class="wi">💡</span>
+    <p><strong>Recomendación adicional:</strong> Agregar una quinta destacada "Preguntas" con respuestas a dudas frecuentes de Stories. Contenido de bajo esfuerzo y alta utilidad para quien está evaluando si agendar.</p>
+  </div>
+</div>
+
+<!-- PÚBLICO -->
+<div class="panel" id="publico" role="tabpanel" aria-labelledby="tab-publico" aria-hidden="true">
+  <div class="pub-grid">
+    <div class="pub-card">
+      <h4 style="color:var(--blue);">Perfil demográfico</h4>
+      <ul>
+        <li><strong>Edad principal:</strong> 28–50 años</li>
+        <li><strong>Género:</strong> Mujeres 70–75% · Hombres 25–30%</li>
+        <li><strong>NSE:</strong> ABC1 y C2</li>
+        <li><strong>Ubicación:</strong> Temuco + radio 40 km</li>
+        <li><strong>Perfil:</strong> Profesionales, ejecutivas, docentes, empresarias</li>
+        <li><strong>Educación:</strong> Universitaria completa o postgrado</li>
+      </ul>
+    </div>
+    <div class="pub-card">
+      <h4 style="color:var(--teal);">Perfil psicográfico</h4>
+      <ul>
+        <li>Busca resultados naturales — no quiere verse "intervenida"</li>
+        <li>Valora la credencial médica sobre el precio</li>
+        <li>Ya tiene rutina de skincare pero siente que no alcanza</li>
+        <li>Informada: llega sabiendo qué quiere pero necesita validación</li>
+        <li>Leal si hay confianza establecida</li>
+        <li>Sensible al trato personalizado</li>
+      </ul>
+    </div>
+    <div class="pub-card">
+      <h4 style="color:var(--coral);">Miedos y frustraciones</h4>
+      <ul>
+        <li>"Me van a dejar con cara congelada o artificial"</li>
+        <li>"No sé si quien me lo aplica está calificado"</li>
+        <li>"Gasté plata en cosas que no funcionaron"</li>
+        <li>"No sé por dónde empezar ni cuánto invertir"</li>
+        <li>"Me da vergüenza admitir que quiero hacerme algo"</li>
+        <li>"Qué dirán si me ven diferente"</li>
+      </ul>
+    </div>
+    <div class="pub-card">
+      <h4 style="color:var(--purple);">Anhelos y motivaciones</h4>
+      <ul>
+        <li>Verse como se siente por dentro — descansada, no más joven</li>
+        <li>Recuperar la confianza en su imagen</li>
+        <li>Que nadie note que "se hizo algo"</li>
+        <li>Encontrar a alguien de confianza que la guíe</li>
+        <li>Ser tratada como paciente, no como número</li>
+        <li>Sentir que la inversión vale lo que cuesta</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pub-full">
+    <h4 style="color:var(--amber);">Comportamiento de compra en Temuco</h4>
+    <p>Investiga en Google e Instagram antes de contactar. Pregunta a amigas por recomendación directa. Evalúa 2–4 opciones antes de decidir. La decisión se toma en 1–3 días después de la consulta si hubo confianza. El boca a boca tiene peso desproporcionado — una paciente satisfecha refiere a 5–10 personas de su círculo profesional.</p>
+  </div>
+</div>
+
+<!-- FUTURO -->
+<div class="panel" id="futuro" role="tabpanel" aria-labelledby="tab-futuro" aria-hidden="true">
+  <div class="fut-card">
+    <div class="fut-header">
+      <div class="fut-num bg-teal">M2</div>
+      <h3>Mes 2 — Activar Pilar 2: Conexión humana</h3>
+    </div>
+    <div class="fut-body">
+      <p>Con la autoridad médica establecida, se integra la multipotencialidad como prueba de carácter. Los 15 viajes a Disney, el tango, el MBA — no como contenido random sino como evidencia de que va a fondo en todo lo que ama. El público que la sigue por su autoridad empieza a quererla como persona. Esa combinación construye comunidad leal que compra.</p>
+      <div class="tags" style="margin-top:0.75rem;">
+        <span class="tag bg-purple">Disney como autoridad de vida</span>
+        <span class="tag bg-blue">MBA como credencial de negocio</span>
+        <span class="tag bg-teal">Maternidad como humanización</span>
+      </div>
+    </div>
+  </div>
+  <div class="fut-card">
+    <div class="fut-header">
+      <div class="fut-num bg-purple">M3</div>
+      <h3>Mes 3 — Activar Pilar 3: Conversión ética y casos clínicos</h3>
+    </div>
+    <div class="fut-body">
+      <p>Con autoridad y conexión establecidas, el contenido de conversión funciona de forma natural. Casos clínicos completos, proceso de evaluación paso a paso, presentación profunda del equipo. El "Método O2" empieza a comunicarse como diferenciador de sistema, no solo de médica.</p>
+    </div>
+  </div>
+  <div class="opp-box">
+    <h4>💡 Oportunidad de negocio adicional: cursos de optimización de procesos para clínicas</h4>
+    <p>La Dra. Joyce reorganiza clínicas de colegas en horas liberando tiempo y mejorando ingresos. Con su MBA y su experiencia administrando O2 Aesthetics tiene los ingredientes para un curso online de gestión de clínicas dentales o estéticas. Instagram sería el canal de captación natural. Cuando el perfil tenga base de autoridad construida (mes 3–4), se puede testear ese contenido orgánicamente para validar el interés antes de lanzar. Ingreso extra con altísimo potencial para el mercado de profesionales de la salud en Chile.</p>
+  </div>
+</div>
+
+</div><!-- end panels -->
+
+<footer>
+  Elaborado por <strong>Nataly Gómez</strong> · Periodista & Estratega Digital · Osorno, Chile · Mayo 2026<br>
+  Documento confidencial para uso exclusivo de Dra. Joyce Matheson · O2 Aesthetics, Temuco
+</footer>
+
+<script>
+const panels = Array.from(document.querySelectorAll('.panel'));
+const tabButtons = Array.from(document.querySelectorAll('.tab-btn'));
+const validTabIds = new Set(tabButtons.map(tab => tab.dataset.tab));
+
+tabButtons.forEach(tab => {
+  tab.id = `tab-${tab.dataset.tab}`;
+});
+
+function activateTab(id, options = {}) {
+  const { updateHash = true, scroll = true } = options;
+  const safeId = validTabIds.has(id) ? id : 'base';
+  const activeButton = tabButtons.find(tab => tab.dataset.tab === safeId);
+  const activePanel = document.getElementById(safeId);
+
+  panels.forEach(panel => {
+    const isActive = panel.id === safeId;
+    panel.classList.toggle('active', isActive);
+    panel.setAttribute('aria-hidden', String(!isActive));
+  });
+
+  tabButtons.forEach(tab => {
+    const isActive = tab === activeButton;
+    tab.classList.toggle('active', isActive);
+    tab.setAttribute('aria-selected', String(isActive));
+  });
+
+  if (updateHash) {
+    const nextHash = `#${safeId}`;
+    if (window.location.hash !== nextHash) {
+      if (window.history && typeof window.history.replaceState === 'function') {
+        window.history.replaceState(null, '', nextHash);
+      } else {
+        window.location.hash = safeId;
+      }
+    }
+  }
+
+  if (scroll) {
+    window.scrollTo({ top: document.querySelector('.tabs-wrap').offsetTop - 10, behavior: 'smooth' });
+  }
+
+  return { activeButton, activePanel };
+}
+
+function show(id) {
+  activateTab(id);
+}
+
+function syncTabFromHash() {
+  const hashId = window.location.hash.replace('#', '');
+  activateTab(hashId || 'base', { updateHash: false, scroll: false });
+}
+
+window.addEventListener('hashchange', syncTabFromHash);
+window.addEventListener('DOMContentLoaded', syncTabFromHash);
+</script>
+</body>
+</html>
